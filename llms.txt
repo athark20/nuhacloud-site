@@ -5,7 +5,8 @@
 ## Pages
 
 - [NuhaCloud](https://nuhacloud.ae/): What NuhaCloud is, how it works, what the PC has, questions and answers, and the early-access sign-up.
-- [Privacy notice](https://plinthera.com/privacy.html#nuha): What NuhaCloud collects when you sign up for early access, why, how long it is kept, and how to have it removed.
+- [Privacy notice](https://nuhacloud.ae/privacy/): What NuhaCloud collects when you sign up for early access, why, how long it is kept, and how to have it removed.
+- [Terms of service](https://nuhacloud.ae/terms/): The terms for using nuhacloud.ae and joining NuhaCloud early access.
 
 ## Contact
 

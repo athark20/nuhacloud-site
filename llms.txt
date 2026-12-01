@@ -1,0 +1,13 @@
+# NuhaCloud
+
+> NuhaCloud is cloud gaming for the UAE: a Windows gaming PC with NVIDIA graphics in the cloud, streamed to the laptop you already have and paid by the hour in dirhams. Players sign in to Steam, Epic Games or any PC launcher and play the games they already own. NuhaCloud is made by Plinthera and is in early access.
+
+## Pages
+
+- [NuhaCloud](https://nuhacloud.ae/): What NuhaCloud is, how it works, what the PC has, questions and answers, and the early-access sign-up.
+- [Privacy notice](https://plinthera.com/privacy.html#nuha): What NuhaCloud collects when you sign up for early access, why, how long it is kept, and how to have it removed.
+
+## Contact
+
+- Support: support@nuhacloud.ae
+- Made by [Plinthera](https://plinthera.com/), Pune, India
